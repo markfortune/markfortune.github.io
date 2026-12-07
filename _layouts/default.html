@@ -17,15 +17,14 @@
 <body>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
       <nav class="site-nav" aria-label="Main">
-        {% assign nav = "/research/|Research,/luas/|luas,/publications/|Publications,/about/|About,/cv/|CV" | split: "," %}
+        {% assign nav = "/|Home,/research/|Research,/publications/|Publications,/about/|About,/cv/|CV" | split: "," %}
         {% for item in nav %}
           {% assign parts = item | split: "|" %}
           <a href="{{ parts[0] | relative_url }}" {% if page.url == parts[0] %}class="active" aria-current="page"{% endif %}>{{ parts[1] }}</a>
         {% endfor %}
         {% if site.show_blog %}
-          <a href="{{ '/blog/' | relative_url }}" {% if page.url contains '/blog/' %}class="active"{% endif %}>Blog</a>
+          <a href="{{ '/blog/' | relative_url }}" {% if page.url contains '/blog/' %}class="active" aria-current="page"{% endif %}>Blog</a>
         {% endif %}
       </nav>
     </div>
