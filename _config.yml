@@ -11,7 +11,7 @@ author:
   affiliation: Macquarie University, Sydney
   email: your.name@mq.edu.au          # TODO: replace
   github: markfortune
-  portrait: ""                        # e.g. /assets/img/portrait.jpg
+  portrait: /assets/img/portrait.jpg
   orcid: ""                           # e.g. 0000-0000-0000-0000
   ads: ""                             # NASA ADS library/author query URL
   scholar: ""                         # Google Scholar profile URL
