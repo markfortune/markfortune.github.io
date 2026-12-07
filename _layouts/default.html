@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% if site.noindex %}<meta name="robots" content="noindex, nofollow">{% endif %}
+  {% seo %}
+  {% feed_meta %}
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  {% if page.math %}
+  <script>
+    window.MathJax = { tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] } };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+  {% endif %}
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+      <nav class="site-nav" aria-label="Main">
+        {% assign nav = "/research/|Research,/luas/|luas,/publications/|Publications,/about/|About,/cv/|CV" | split: "," %}
+        {% for item in nav %}
+          {% assign parts = item | split: "|" %}
+          <a href="{{ parts[0] | relative_url }}" {% if page.url == parts[0] %}class="active" aria-current="page"{% endif %}>{{ parts[1] }}</a>
+        {% endfor %}
+        {% if site.show_blog %}
+          <a href="{{ '/blog/' | relative_url }}" {% if page.url contains '/blog/' %}class="active"{% endif %}>Blog</a>
+        {% endif %}
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap content">
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>&copy; {{ site.time | date: "%Y" }} {{ site.author.name }}</span>
+      <span class="links">
+        {% if site.author.email %}<a href="mailto:{{ site.author.email }}">Email</a>{% endif %}
+        {% if site.author.github %}<a href="https://github.com/{{ site.author.github }}">GitHub</a>{% endif %}
+        {% if site.author.orcid != "" %}<a href="https://orcid.org/{{ site.author.orcid }}">ORCID</a>{% endif %}
+        {% if site.author.ads != "" %}<a href="{{ site.author.ads }}">ADS</a>{% endif %}
+        {% if site.author.scholar != "" %}<a href="{{ site.author.scholar }}">Scholar</a>{% endif %}
+        {% if site.author.bluesky != "" %}<a href="{{ site.author.bluesky }}">Bluesky</a>{% endif %}
+      </span>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,47 @@
+# ---------------------------------------------------------------
+# Site settings — edit these first
+# ---------------------------------------------------------------
+title: Mark Fortune
+description: >-
+  Exoplanet astronomer working on JWST transit and eclipse observations
+  and fast Gaussian process methods for spectroscopic time series.
+author:
+  name: Mark Fortune
+  role: Postdoctoral Researcher
+  affiliation: Macquarie University, Sydney
+  email: your.name@mq.edu.au          # TODO: replace
+  github: markfortune
+  portrait: ""                        # e.g. /assets/img/portrait.jpg
+  orcid: ""                           # e.g. 0000-0000-0000-0000
+  ads: ""                             # NASA ADS library/author query URL
+  scholar: ""                         # Google Scholar profile URL
+  bluesky: ""                         # e.g. https://bsky.app/profile/you
+
+# For a user site (repo named markfortune.github.io) leave baseurl empty.
+url: "https://markfortune.github.io"
+baseurl: ""
+
+# While true, every page tells search engines not to index it.
+# Set to false when you're happy for the site to be found.
+noindex: true
+
+# Show the Blog link in the navigation bar (turn on once you have posts)
+show_blog: false
+
+# ---------------------------------------------------------------
+# Build settings (you shouldn't need to touch these)
+# ---------------------------------------------------------------
+markdown: kramdown
+permalink: /blog/:year/:title/
+timezone: Australia/Sydney
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-feed
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle

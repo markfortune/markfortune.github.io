@@ -1,0 +1,131 @@
+/* ------------------------------------------------------------
+   Simple academic site — one stylesheet, light + dark mode.
+   Change the accent colour in :root to restyle the whole site.
+   ------------------------------------------------------------ */
+:root {
+  --bg: #fdfdfb;
+  --fg: #1f2328;
+  --muted: #5d6570;
+  --rule: #e4e4df;
+  --card: #f5f5f1;
+  --accent: #1d5f8a;
+  --accent-soft: #e5eff6;
+  --maxw: 46rem;
+  --serif: "Charter", "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14171b;
+    --fg: #e6e6e3;
+    --muted: #9aa3ad;
+    --rule: #2a2f36;
+    --card: #1b1f25;
+    --accent: #7cb7e0;
+    --accent-soft: #1d2a36;
+  }
+}
+
+* { box-sizing: border-box; }
+html { font-size: 17px; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--sans);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 1.25rem; }
+
+/* Header */
+.site-header { border-bottom: 1px solid var(--rule); }
+.header-inner {
+  display: flex; flex-wrap: wrap; align-items: baseline;
+  justify-content: space-between; gap: .5rem 1.5rem;
+  padding-top: 1.1rem; padding-bottom: 1.1rem;
+}
+.site-title {
+  font-family: var(--serif); font-size: 1.3rem; font-weight: 700;
+  color: var(--fg); text-decoration: none;
+}
+.site-nav { display: flex; flex-wrap: wrap; gap: .25rem 1.1rem; }
+.site-nav a { color: var(--muted); text-decoration: none; font-size: .95rem; }
+.site-nav a:hover, .site-nav a.active { color: var(--accent); }
+.site-nav a.active { font-weight: 600; }
+
+/* Content */
+.content { padding-top: 2.5rem; padding-bottom: 3.5rem; min-height: 70vh; }
+h1, h2, h3 { font-family: var(--serif); line-height: 1.25; margin: 2rem 0 .6rem; }
+h1 { font-size: 2rem; }
+h2 { font-size: 1.4rem; padding-bottom: .25rem; border-bottom: 1px solid var(--rule); }
+h3 { font-size: 1.12rem; }
+.page-title { margin-top: 0; }
+.page-subtitle { color: var(--muted); margin-top: -.3rem; font-size: 1.05rem; }
+a { color: var(--accent); text-underline-offset: 2px; }
+a:hover { text-decoration-thickness: 2px; }
+img { max-width: 100%; height: auto; }
+figure { margin: 1.5rem 0; }
+figcaption { color: var(--muted); font-size: .88rem; margin-top: .4rem; }
+hr { border: none; border-top: 1px solid var(--rule); margin: 2.5rem 0; }
+blockquote { margin: 1.2rem 0; padding: .2rem 1rem; border-left: 3px solid var(--accent); color: var(--muted); }
+code { font-family: var(--mono); font-size: .88em; background: var(--card); padding: .1em .35em; border-radius: 4px; }
+pre { background: var(--card); padding: 1rem; border-radius: 6px; overflow-x: auto; line-height: 1.45; }
+pre code { background: none; padding: 0; }
+table { border-collapse: collapse; width: 100%; font-size: .93rem; }
+th, td { text-align: left; padding: .45rem .6rem; border-bottom: 1px solid var(--rule); }
+
+/* Home intro */
+.intro { display: flex; gap: 1.75rem; align-items: center; margin-bottom: 1rem; }
+.intro img.portrait {
+  width: 150px; height: 150px; border-radius: 50%; object-fit: cover;
+  flex-shrink: 0; border: 1px solid var(--rule);
+}
+.intro h1 { margin: 0 0 .2rem; }
+.intro .role { color: var(--muted); margin: 0; }
+@media (max-width: 560px) { .intro { flex-direction: column; align-items: flex-start; } }
+
+/* Small pill links (paper / code / docs) */
+.pills { display: flex; flex-wrap: wrap; gap: .45rem; margin: .5rem 0 0; padding: 0; list-style: none; }
+.pills a {
+  display: inline-block; font-size: .8rem; font-weight: 600; letter-spacing: .02em;
+  padding: .15rem .6rem; border-radius: 999px; text-decoration: none;
+  color: var(--accent); background: var(--accent-soft);
+}
+.pills a:hover { filter: brightness(.95); }
+
+/* Project cards on the Research page */
+.project { padding: 1.1rem 1.25rem; margin: 1.1rem 0; background: var(--card); border-radius: 8px; }
+.project h3 { margin-top: .2rem; }
+.project > :first-child { margin-top: 0; }
+.project p:last-child { margin-bottom: 0; }
+.tag { font-size: .75rem; font-weight: 600; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+
+/* Publications */
+.pubs { list-style: none; padding: 0; }
+.pubs li { margin: 0 0 1.3rem; }
+.pubs .pub-title { font-weight: 600; }
+.pubs .pub-authors, .pubs .pub-venue { color: var(--muted); font-size: .93rem; }
+.me { color: var(--fg); font-weight: 600; text-decoration: underline; text-decoration-color: var(--accent); }
+
+/* Blog list */
+.post-list { list-style: none; padding: 0; }
+.post-list li { margin-bottom: 1rem; }
+.post-meta { color: var(--muted); font-size: .9rem; }
+.back { margin-top: 3rem; }
+
+/* Placeholder notes — visible reminders of what still needs writing.
+   Delete each one as you replace it with real content. */
+.todo {
+  border: 1px dashed #c9a227; background: rgba(201, 162, 39, .08);
+  color: var(--fg); padding: .6rem .9rem; border-radius: 6px; font-size: .92rem;
+}
+.todo::before { content: "To do: "; font-weight: 700; color: #a8861a; }
+
+/* Footer */
+.site-footer { border-top: 1px solid var(--rule); color: var(--muted); font-size: .88rem; }
+.footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem; padding-top: 1.2rem; padding-bottom: 1.5rem; }
+.site-footer .links a { color: var(--muted); margin-left: 1rem; text-decoration: none; }
+.site-footer .links a:first-child { margin-left: 0; }
+.site-footer .links a:hover { color: var(--accent); }
