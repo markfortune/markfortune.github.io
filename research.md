@@ -56,7 +56,7 @@ We then applied this approach to real observations of the hot Jupiter WASP-31 b 
 
 <ul class="pills">
   <li><a href="https://arxiv.org/abs/2611.09198">arXiv</a></li>
-  <li><a href="{{ '/luas/' | relative_url }}">luas</a></li>
+  <li><a href="https://github.com/markfortune/luas">luas</a></li>
 </ul>
 
 <img class="side-photo" src="{{ '/assets/img/MultiLowRankKernel_Nalpha1_cost.png' | relative_url }}" alt="MultiLowRankKernel runtime cost">
