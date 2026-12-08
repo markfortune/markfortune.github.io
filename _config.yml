@@ -23,7 +23,7 @@ baseurl: ""
 
 # While true, every page tells search engines not to index it.
 # Set to false when you're happy for the site to be found.
-noindex: true
+noindex: false
 
 # Show the Blog link in the navigation bar (turn on once you have posts)
 show_blog: false

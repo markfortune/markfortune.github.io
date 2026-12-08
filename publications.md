@@ -4,7 +4,7 @@ title: Publications
 permalink: /publications/
 ---
 
-See [SciX](https://scixplorer.org/search?ads_compat=1&fq=%7B%21type%3Daqp+v%3D%24fq_database%7D&fq_database=%28database%3Aastronomy%29&fromADS=True&p=1&q=author%3A%28%22Fortune%2C+M.%22%29%2C++year%3A2023-&sort=date+desc&d=astrophysics) (previously NASA/ADS) or my [ORCID profile](https://orcid.org/0000-0002-8938-9715) for a full list of publications.
+See [SciX](https://scixplorer.org/search?ads_compat=1&fq=%7B%21type%3Daqp+v%3D%24fq_database%7D&fq_database=%28database%3Aastronomy%29&fromADS=True&p=1&q=author%3A%28%22Fortune%2C+M.%22%29%2C++year%3A2023-&sort=date+desc&d=astrophysics) (previously NASA/ADS) or my [ORCID profile](https://orcid.org/0000-0002-8938-9715) for a full list of publications. Only my first-author publications are listed below.
 
 ## First-author papers
 
