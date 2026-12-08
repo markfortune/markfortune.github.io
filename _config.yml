@@ -17,6 +17,9 @@ author:
   scholar: "https://scholar.google.com/citations?user=OLQZQ7EAAAAJ&hl=en&oi=ao"                         # Google Scholar profile URL
   bluesky: ""                         # e.g. https://bsky.app/profile/you
 
+webmaster_verifications:
+  google: OQRmMcurNtyI4whXfJGauxXgvr7-HLuyK_-_ZdjjTDU
+
 # For a user site (repo named markfortune.github.io) leave baseurl empty.
 url: "https://markfortune.github.io"
 baseurl: ""
@@ -38,6 +41,7 @@ timezone: Australia/Sydney
 plugins:
   - jekyll-seo-tag
   - jekyll-feed
+  - jekyll-sitemap
 
 exclude:
   - README.md
