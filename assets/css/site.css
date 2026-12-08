@@ -88,6 +88,17 @@ th, td { text-align: left; padding: .45rem .6rem; border-bottom: 1px solid var(-
   border-radius: 10px; border: 1px solid var(--rule);
 }
 .content h2 { clear: both; }
+/* Full-width photo (e.g. group photo on the About page) */
+.wide-photo { display: block; width: 100%; margin: 1.5rem 0; border-radius: 10px; border: 1px solid var(--rule); }
+
+/* Photo floated beside a section's text (e.g. About page) */
+.side-photo {
+  float: right; width: 320px; margin: .3rem 0 1rem 1.75rem;
+  border-radius: 10px; border: 1px solid var(--rule);
+}
+@media (max-width: 640px) {
+  .side-photo { float: none; display: block; width: 100%; margin: 0 0 1.25rem; }
+}
 @media (max-width: 640px) {
   .hero-photo { float: none; display: block; width: 100%; max-width: 360px; margin: 0 0 1.25rem; }
 }

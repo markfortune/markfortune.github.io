@@ -4,7 +4,7 @@ title: Publications
 permalink: /publications/
 ---
 
-<p class="todo">Add co-authored papers and set the ADS link in <code>_config.yml</code>. A NASA ADS library link is the easiest way to keep a full, always-current list.</p>
+See [SciX](https://scixplorer.org/search?ads_compat=1&fq=%7B%21type%3Daqp+v%3D%24fq_database%7D&fq_database=%28database%3Aastronomy%29&fromADS=True&p=1&q=author%3A%28%22Fortune%2C+M.%22%29%2C++year%3A2023-&sort=date+desc&d=astrophysics) (previously NASA/ADS) or my [ORCID profile](https://orcid.org/0000-0002-8938-9715) for a full list of publications.
 
 ## First-author papers
 
@@ -24,6 +24,7 @@ permalink: /publications/
     <div class="pub-venue">A&amp;A, 701, A25 (2025)</div>
     <ul class="pills">
       <li><a href="https://doi.org/10.1051/0004-6361/202554198">DOI</a></li>
+      <li><a href="https://arxiv.org/abs/2505.22186">arXiv</a></li>
     </ul>
   </li>
   <li>
@@ -33,11 +34,7 @@ permalink: /publications/
     <ul class="pills">
       <li><a href="https://doi.org/10.1051/0004-6361/202347613">DOI</a></li>
       <li><a href="https://arxiv.org/abs/2402.15204">arXiv</a></li>
-      <li><a href="https://github.com/markfortune/luas">code</a></li>
     </ul>
   </li>
 </ul>
 
-## Co-authored papers
-
-<p class="todo">List co-authored papers here in the same format.</p>

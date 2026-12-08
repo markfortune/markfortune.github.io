@@ -14,7 +14,7 @@ Source for my academic website, built with [Jekyll](https://jekyllrb.com/) and h
 | `about.md` | Personal page |
 | `cv.md` + `assets/cv.pdf` | CV page and the PDF it links to |
 | `blog.md`, `_posts/`, `_drafts/` | Blog index, published posts, unpublished drafts |
-| `assets/css/style.css` | All styling (change `--accent` to recolour the site) |
+| `assets/css/site.css` | All styling (change `--accent` to recolour the site) |
 | `assets/img/` | Images |
 | `_layouts/` | Page templates (header, nav, footer) |
 
