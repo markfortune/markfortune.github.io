@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Reliable Inference About Exoplanet Atmospheres
+title: Reliable Inference of Exoplanet Atmospheres
 # subtitle: Modelling correlated noise to get more reliable exoplanet spectra.
 permalink: /research/
 ---

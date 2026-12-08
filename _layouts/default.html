@@ -15,6 +15,16 @@
   {% endif %}
 </head>
 <body>
+  <div class="topbar">
+    <div class="wrap topbar-inner" aria-label="Contact and profiles">
+      {% if site.author.email %}<a href="mailto:{{ site.author.email }}">Email</a>{% endif %}
+      {% if site.author.github %}<a href="https://github.com/{{ site.author.github }}">GitHub</a>{% endif %}
+      {% if site.author.orcid != "" %}<a href="https://orcid.org/{{ site.author.orcid }}">ORCID</a>{% endif %}
+      {% if site.author.ads != "" %}<a href="{{ site.author.ads }}">ADS</a>{% endif %}
+      {% if site.author.scholar != "" %}<a href="{{ site.author.scholar }}">Scholar</a>{% endif %}
+      {% if site.author.bluesky != "" %}<a href="{{ site.author.bluesky }}">Bluesky</a>{% endif %}
+    </div>
+  </div>
   <header class="site-header">
     <div class="wrap header-inner">
       <nav class="site-nav" aria-label="Main">
@@ -37,14 +47,6 @@
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <span>&copy; {{ site.time | date: "%Y" }} {{ site.author.name }}</span>
-      <span class="links">
-        {% if site.author.email %}<a href="mailto:{{ site.author.email }}">Email</a>{% endif %}
-        {% if site.author.github %}<a href="https://github.com/{{ site.author.github }}">GitHub</a>{% endif %}
-        {% if site.author.orcid != "" %}<a href="https://orcid.org/{{ site.author.orcid }}">ORCID</a>{% endif %}
-        {% if site.author.ads != "" %}<a href="{{ site.author.ads }}">ADS</a>{% endif %}
-        {% if site.author.scholar != "" %}<a href="{{ site.author.scholar }}">Scholar</a>{% endif %}
-        {% if site.author.bluesky != "" %}<a href="{{ site.author.bluesky }}">Bluesky</a>{% endif %}
-      </span>
     </div>
   </footer>
 </body>
